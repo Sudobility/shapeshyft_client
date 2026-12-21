@@ -7,8 +7,8 @@
       "devDependencies": {
         "@eslint/js": "~10.0.1",
         "@sudobility/di": "^1.5.91",
-        "@sudobility/shapeshyft_types": "^1.1.37",
-        "@sudobility/types": "^1.11.2",
+        "@sudobility/shapeshyft_types": "^1.1.38",
+        "@sudobility/types": "^1.11.3",
         "@tanstack/react-query": "~5.104.5",
         "@testing-library/dom": "~10.4.2",
         "@testing-library/react": "~16.3.3",
@@ -27,8 +27,8 @@
         "vitest": "~4.1.12",
       },
       "peerDependencies": {
-        "@sudobility/shapeshyft_types": "^1.1.37",
-        "@sudobility/types": "^1.11.2",
+        "@sudobility/shapeshyft_types": "^1.1.38",
+        "@sudobility/types": "^1.11.3",
         "@tanstack/react-query": ">=5.0.0",
         "react": ">=18.0.0",
       },
@@ -387,9 +387,9 @@
 
     "@sudobility/shapeshyft_engine": ["@sudobility/shapeshyft_engine@1.0.12", "https://npm.pkg.github.com/download/@sudobility/shapeshyft_engine/1.0.12/eb2fc50373abd3808ed16f948001f6e091ddea52", { "dependencies": { "@sudobility/types": "^1.9.72" }, "peerDependencies": { "@anthropic-ai/sdk": "^0.39.0", "@google/generative-ai": "^0.21.0", "groq-sdk": "^0.37.0", "openai": "^4.77.0", "sharp": "^0.35.4" } }, "sha512-gNVH89kzF7eVTwW+nXNKh1+eCEyjv3yluiiYUAw+xJfYsqbcKliMOFCT2Bs8RGczFC1juUCOscwbFlhCSlhsHA=="],
 
-    "@sudobility/shapeshyft_types": ["@sudobility/shapeshyft_types@1.1.37", "https://npm.pkg.github.com/download/@sudobility/shapeshyft_types/1.1.37/a43bf49f87b9fbc43b5c81c3332b52462850c3dc", { "peerDependencies": { "@sudobility/shapeshyft_engine": "^1.0.23", "@sudobility/types": "^1.11.2" } }, "sha512-aoBtOdLQiL0IyPraXaOSp9rvxc/qePbmUtT3V8RmN96mciIOtmvEs6PDflQlpkwjiVGDFmKHuJDoFunc4ayGxg=="],
+    "@sudobility/shapeshyft_types": ["@sudobility/shapeshyft_types@1.1.38", "https://npm.pkg.github.com/download/@sudobility/shapeshyft_types/1.1.38/8f11472eba21d5aa3ed122c216c02228772716ce", { "peerDependencies": { "@sudobility/shapeshyft_engine": "^1.0.24", "@sudobility/types": "^1.11.3" } }, "sha512-XnISGHglt9QoxOJpCtlljJVkyvucsWheLpUs1LFYCIwphX+MT6TExaPj4s6iKbCudje4AUBXuq5wEKVscoveXQ=="],
 
-    "@sudobility/types": ["@sudobility/types@1.11.2", "https://npm.pkg.github.com/download/@sudobility/types/1.11.2/d6d0b1809eaca31ef737646032cc431111b58a49", {}, "sha512-gg+bPtcOGNETDt9oNdjcn7R22EfFWmRxMOhj0ADwulBJ9tJ4NaMaXkrTtkWF+figSDZqmD9a9kodgOHseq8gsQ=="],
+    "@sudobility/types": ["@sudobility/types@1.11.3", "https://npm.pkg.github.com/download/@sudobility/types/1.11.3/b7f1501bb89ffdc505bf3114e8d65b55bf8bcee8", {}, "sha512-XswVTxAzl/44OKF45ZB6HN8gEDDsxSlHIjl0feed2JhKRrDtpToHApONa81D2g3s9y5rCyR8LVCjXI3HuBeGRQ=="],
 
     "@tanstack/query-core": ["@tanstack/query-core@5.104.5", "", {}, "sha512-Q94gI8Opd+CbdVNOdj8ZCyV8WqLYitrDq1t96Xc8WZT6lY0r5iRnJLXYDxMex7EEf2v+mXvn4FcjaBKSxXZQ9A=="],
 
